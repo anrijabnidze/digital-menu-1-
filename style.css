@@ -42,3 +42,15 @@ footer {
   font-size: 14px;
   color: #7a6554;
 }
+#desserts {
+  background-color: #fff0f3;
+  border: 2px dashed #d6336c;
+  border-radius: 10px;
+  padding: 10px 20px;
+  margin-top: 30px;
+}
+
+#desserts h2 {
+  color: #d6336c;
+  border-bottom-color: #f3a6bd;
+}
