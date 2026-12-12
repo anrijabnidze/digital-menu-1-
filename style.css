@@ -65,3 +65,82 @@ footer {
   border-radius: 8px;
   margin-bottom: 20px;
 }
+/* ===== General styles ===== */
+body {
+  background-color: #fdf6ec;
+  font-family: Arial, sans-serif;
+  color: #3e2a1e;
+  margin: 0;
+  padding: 20px;
+}
+
+header, main, footer {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+header {
+  text-align: center;
+}
+
+h1 {
+  font-size: 48px;
+  color: #6f4e37;
+  margin-bottom: 5px;
+}
+
+h2 {
+  color: #a0522d;
+  border-bottom: 2px solid #d9b99b;
+  padding-bottom: 6px;
+}
+
+p {
+  line-height: 1.5;
+}
+
+/* ===== Promo banner ===== */
+.promo-banner {
+  background-color: #d6336c;
+  color: #fff;
+  text-align: center;
+  font-weight: bold;
+  font-size: 18px;
+  letter-spacing: 0.5px;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+/* ===== Dishes and drinks ===== */
+li {
+  list-style: none;
+  background-color: #fff;
+  margin-bottom: 12px;
+  padding: 14px 16px;
+  border-left: 5px solid #a0522d;
+  border-radius: 6px;
+  font-size: 18px;
+}
+
+/* ===== Desserts ===== */
+#desserts {
+  background-color: #fff0f3;
+  border: 2px dashed #d6336c;
+  border-radius: 10px;
+  padding: 10px 20px;
+  margin-top: 30px;
+}
+
+#desserts h2 {
+  color: #d6336c;
+  border-bottom-color: #f3a6bd;
+}
+
+/* ===== Footer ===== */
+footer {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 14px;
+  color: #7a6554;
+}
